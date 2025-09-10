@@ -2,3 +2,4 @@
 
 1. ls = list files
 2. cd = change directory
+3. pwd = print current working directory
