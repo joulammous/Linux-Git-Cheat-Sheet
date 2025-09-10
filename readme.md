@@ -10,3 +10,7 @@
 8. touch = create an empty file
 9. cat = view the content of a file
 10. find = search for files and directories
+
+# Git Commands
+
+1. git init = initialize an existing directory as Git repo
