@@ -8,3 +8,4 @@
 6. cp = copy files and directories
 7. mv = move/rename files and directories
 8. touch = create an empty file
+9. cat = view the content of a file
