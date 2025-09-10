@@ -5,3 +5,4 @@
 3. pwd = print current working directory
 4. mkdir = create a new directory
 5. rm = remove files and directories
+6. cp = copy files and directories
