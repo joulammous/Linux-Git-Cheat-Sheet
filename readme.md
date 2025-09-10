@@ -15,3 +15,4 @@
 
 1. git init = initialize an existing directory as Git repo
 2. git status = show modified files in working directory
+3. git add = add a file to your next commit
