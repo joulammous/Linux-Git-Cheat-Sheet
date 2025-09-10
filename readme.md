@@ -4,3 +4,4 @@
 2. cd = change directory
 3. pwd = print current working directory
 4. mkdir = create a new directory
+5. rm = remove files and directories
