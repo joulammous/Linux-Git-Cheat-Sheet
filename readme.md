@@ -6,3 +6,4 @@
 4. mkdir = create a new directory
 5. rm = remove files and directories
 6. cp = copy files and directories
+7. mv = move/rename files and directories
