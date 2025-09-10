@@ -14,3 +14,4 @@
 # Git Commands
 
 1. git init = initialize an existing directory as Git repo
+2. git status = show modified files in working directory
