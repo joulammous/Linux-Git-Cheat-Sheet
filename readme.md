@@ -17,3 +17,4 @@
 2. git status = show modified files in working directory
 3. git add = add a file to your next commit
 4. git branch = list your branches
+5. git log = show all commits in current branch's history
