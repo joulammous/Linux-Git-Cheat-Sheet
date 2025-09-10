@@ -9,3 +9,4 @@
 7. mv = move/rename files and directories
 8. touch = create an empty file
 9. cat = view the content of a file
+10. find = search for files and directories
